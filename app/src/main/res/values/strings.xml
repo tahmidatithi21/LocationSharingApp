@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">job3locatitonapp</string>
+    <string name="title_activity_maps">Map View</string>
+    <string name="get_location">Get Location</string>
+    <string name="save_location">Save Location</string>
+    <string name="show_location">Show Location</string>
+    <string name="update_name_hint">Update Name</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="welcome">Welcome</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="login_sign_up">Login / Sign Up</string>
+    <string name="my_name">My Name</string>
+    <string name="my_email">My Email</string>
+    <string name="my_location">My Location</string>
+    <string name="friends">Friends</string>
+    <string name="my_profile">My Profile</string>
+    <string name="friend_list">Friend List</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_email">your@email.com</string>
+    <string name="lat_format">Lat: %s</string>
+    <string name="lng_format">Lng: %s</string>
+    <string name="default_lat">Lat: 0.0</string>
+    <string name="default_lng">Lng: 0.0</string>
+    <string name="content_desc_profile">Profile</string>
+    <string name="content_desc_map">Map</string>
+    <string name="content_desc_logout">Logout</string>
+    <string name="content_desc_menu">Menu</string>
+</resources>

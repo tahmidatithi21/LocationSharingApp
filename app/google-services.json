@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833010700439",
+    "project_id": "job3locatitonapp",
+    "storage_bucket": "job3locatitonapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833010700439:android:d74e261d4498cc3e8319d2",
+        "android_client_info": {
+          "package_name": "com.example.job3locatitonapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZzLrapDl0N00pPeAzhDqwNEW1a_1qhyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
